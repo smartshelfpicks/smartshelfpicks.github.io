@@ -148,6 +148,7 @@ def head(title, desc, path, extra_ld=None, og_image=None):
 <div class="wrap top-in">
 <a class="brand" href="/">{LOGO_SVG}<span>Smart Shelf <b>Picks</b></span></a>
 <nav class="mainnav" aria-label="Main">
+<a href="/guides/">Guides</a>
 <a href="/categories/">Categories</a>
 <a href="/category/deals-steals/">Deals</a>
 <a href="/about/">About</a>
@@ -522,6 +523,11 @@ def main():
         shutil.copy(os.path.join(ROOT, name), os.path.join(OUT, "assets", name))
     pages = build(products, copy)
     build_go(feed.get("go", []))
+    try:
+        import guides
+        guides.run(products, globals())
+    except Exception as ex:
+        print(f"Guides skipped: {ex}")
     print(f"Built {len(pages)} pages from {len(products)} products into {OUT}/")
 
 
