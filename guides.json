@@ -1,0 +1,46 @@
+[
+ {"slug": "holiday-gifts-under-50", "short": "Gifts Under $50",
+  "title": "Holiday Gift Guide: Thoughtful Gifts Under $50",
+  "desc": "Cozy, useful and fun holiday gifts under $50 for tea lovers, outdoor fans, travelers, coffee drinkers and even the dog.",
+  "intro": "Good gifts don't have to cost a lot. These are small, useful things people actually reach for all winter, from cozy socks to a mug that keeps coffee hot.",
+  "tip": "Pair two small gifts, like tea and wool socks, for a cozy bundle that feels bigger than its price.",
+  "items": [
+   {"match": "Harney & Sons Teabag & Honey Sampler", "why": "A sampler of Harney teas with honey sticks to stir in. An easy stocking stuffer for anyone who loves a warm cup."},
+   {"match": "Kyrgies Homespun Wool Socks", "why": "Thick, handmade wool socks that keep feet warm on cold floors. Simple, cozy and always used."},
+   {"match": "Harney & Sons Candy Cane", "why": "Two festive holiday teas in one cheerful box. Pure holiday spirit for tea fans."},
+   {"match": "Harney & Sons Best Sellers", "why": "Four classic Harney teas in tins, a great way to discover new favorites."},
+   {"match": "TideWe Insulated Heated Gloves", "why": "Battery-heated, waterproof gloves for anyone who spends winter outside, from hunters to dog walkers."},
+   {"match": "Smart Mug Warmer Set", "why": "Keeps coffee or tea at the right temperature on a desk. No more cold coffee by mid-morning."},
+   {"match": "Noise Reducing Neck Pillow", "why": "A travel pillow that also muffles noise around the ears. Great for anyone flying home for the holidays."},
+   {"match": "Nextrition Pet Chicken Tummy Treats", "why": "Gentle treats for dogs with sensitive stomachs, because the dog deserves a stocking too."}
+  ]},
+ {"slug": "gifts-for-coffee-lovers", "short": "Gifts for Coffee Lovers",
+  "title": "Gifts for Coffee Lovers: Gear for Better Coffee at Home",
+  "desc": "Burr grinders, coffee scales, milk frothers and mug warmers that help coffee lovers make cafe-style drinks at home.",
+  "intro": "Great coffee at home comes down to a few things: fresh grounds, the right ratio and good milk foam. These picks cover each step, and they make easy gifts for the coffee lover in your life.",
+  "tip": "Grinding beans right before brewing makes the biggest difference. If you only buy one thing, make it the grinder.",
+  "items": [
+   {"match": "G1 Rechargeable Burr Coffee Grinder", "why": "A rechargeable burr grinder for fresh, even grounds at home or on the go."},
+   {"match": "S3 Rechargeable Coffee Scale", "why": "A coffee scale with a built-in brew ratio, so every pour-over tastes the same."},
+   {"match": "S2 Glass Espresso Scale", "why": "A slim glass scale with a timer, sized to fit under an espresso machine."},
+   {"match": "DualFro Ultra Milk Frother", "why": "Heats and froths milk for lattes and cappuccinos with the press of a button."},
+   {"match": "LunaFro Art Handheld Milk Frother", "why": "A handheld frother for quick foam on lattes, hot chocolate or matcha."},
+   {"match": "Smart Mug Warmer Set", "why": "Keeps the finished cup hot on the desk while you work."}
+  ]},
+ {"slug": "cozy-winter-home", "short": "Cozy Winter Home",
+  "title": "Cozy Winter Home: Picks for Warm, Slow Evenings",
+  "desc": "Soft throws, heated blankets, wool slippers, space heaters and warm drinks to make your home cozy all winter.",
+  "intro": "Winter is better with a soft blanket, warm feet and a hot drink. These are our favorite ways to make home feel warm and calm when it's cold outside.",
+  "tip": "Layer textures: a knit throw, wool slippers and warm lighting make a room feel cozy without turning up the heat.",
+  "items": [
+   {"match": "Barefoot Dreams CozyChic Ribbed Throw", "why": "The famously soft throw that lives on the couch all winter."},
+   {"match": "Heated Wearable Blanket by Sharper Image", "why": "A blanket you can wear and heat, perfect for chilly mornings and movie nights."},
+   {"match": "UGG Coco Throw", "why": "A plush UGG throw that's as soft as their slippers."},
+   {"match": "Kyrgies Robe", "why": "A soft, handmade robe for slow winter mornings."},
+   {"match": "Kyrgies Indoor Wool Slides", "why": "Felted wool slippers that keep feet warm and dry on cold floors."},
+   {"match": "Fireplace Ceramic Tower Space Heater", "why": "A space heater with a fireplace-style glow for a warm corner of the room."},
+   {"match": "Wireless Sensor LED Window Candles", "why": "Warm LED window candles that turn on by themselves at dusk."},
+   {"match": "Harney & Sons Hot Cinnamon Spice", "why": "A sweet, spicy tea that tastes like the holidays in a cup."},
+   {"match": "Evergreen Spruce Pre-Lit Garland", "why": "A pre-lit garland for the mantel or stairs that glows all season."}
+  ]}
+]
